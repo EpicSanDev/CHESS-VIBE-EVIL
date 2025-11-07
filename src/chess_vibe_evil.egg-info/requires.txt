@@ -1,0 +1,10 @@
+python-chess>=1.999
+torch>=2.2
+numpy>=1.26
+berserk>=0.13
+pyyaml>=6.0
+tqdm>=4.66
+
+[dev]
+black
+ruff

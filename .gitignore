@@ -1,0 +1,22 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+env/
+venv/
+
+# Training artifacts
+checkpoints/
+data/
+
+# VSCode / IDE
+.vscode/
+.idea/
+
+
+config/lichess.yml

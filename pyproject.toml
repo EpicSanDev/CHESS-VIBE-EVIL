@@ -1,0 +1,22 @@
+[project]
+name = "chess-vibe-evil"
+version = "0.1.0"
+description = "Neural network driven Lichess bot with continual learning hooks."
+authors = [{ name = "Codex Assistant" }]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "python-chess>=1.999",
+    "torch>=2.2",
+    "numpy>=1.26",
+    "berserk>=0.13",
+    "pyyaml>=6.0",
+    "tqdm>=4.66"
+]
+
+[project.optional-dependencies]
+dev = ["black", "ruff"]
+
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
